@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+#switch{
+    width: fit-content;
+    padding: 1em;
+    margin: auto;
+    border: 0.5em solid blue;
+    background-color: blue;
+    color: white;
+    border-radius: 1em;
+}
+#switch:hover{
+    background-color: transparent;
+    color: black;
+}
